@@ -7,6 +7,31 @@
     <meta name="description"
         content="Carte de la densité de population des communes des Pyrénées-Atlantiques et des Hautes-Pyrénées en 2022, avec ses sources">
     <title>Densité de population des communes des Pyrénées-Atlantiques et des Hautes-Pyrénées</title>
+
+    <!-- Style CSS -->
+    <style>
+        h1,
+        figure,
+        table,
+        p {
+            text-align: center;
+        }
+
+        .tableau table {
+            margin: auto;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 12px;
+        }
+
+        th {
+            background-color: lightgray;
+            color: black;
+        }
+    </style>
 </head>
 
 <body>
@@ -15,47 +40,49 @@
     </header>
     <main>
         <figure>
-            <img src="../images/carte-densite-64-65.png" width="1560" height="1040"
+            <img src="../images/ma-carte.png" width="1560" height="1040"
                 alt="Carte de la densité de population des communes des Pyrénées-Atlantiques et des Hautes-Pyrénées en 2022 : densités les plus fortes autour de Pau, de Tarbes et sur la côte basque, de Bayonne à Hendaye ; plus faibles au sud, sur la montagne, où s'étendent de grandes communes à moins de 10 habitants par km²">
             <figcaption>Densité de population des communes en 2022. Carte : master SIGMA, UE802-12.</figcaption>
         </figure>
         <p>La carte rapporte la population municipale de chaque commune à sa surface, en habitants par km². Les densités
             les plus fortes se concentrent autour de Pau, de Tarbes et sur la côte basque ; les plus faibles couvrent la
             montagne, au sud. Les six classes suivent des seuils choisis, déclarés dans la légende.</p>
-        <table>
-            <caption>Sources des données</caption>
-            <thead>
-                <tr>
-                    <th scope="col">Donnée</th>
-                    <th scope="col">Producteur</th>
-                    <th scope="col">Millésime</th>
-                    <th scope="col">Licence</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>Limites et noms des communes</td>
-                    <td>IGN, ADMIN EXPRESS COG CARTO PE</td>
-                    <td>édition 2026</td>
-                    <td>Licence Ouverte 2.0</td>
-                </tr>
-                <tr>
-                    <td>Population municipale</td>
-                    <td>INSEE, diffusée dans ADMIN EXPRESS</td>
-                    <td>population au 1er janvier 2022</td>
-                    <td>Licence Ouverte 2.0</td>
-                </tr>
-                <tr>
-                    <td>Surface des communes</td>
-                    <td>calculée sur IGN, ADMIN EXPRESS COG (tracé à pleine précision)</td>
-                    <td>édition 2026</td>
-                    <td>Licence Ouverte 2.0</td>
-                </tr>
-            </tbody>
-        </table>
+        <div class="tableau">
+            <table>
+                <caption>Sources des données</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Donnée</th>
+                        <th scope="col">Producteur</th>
+                        <th scope="col">Millésime</th>
+                        <th scope="col">Licence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Limites et noms des communes</td>
+                        <td>IGN, ADMIN EXPRESS COG CARTO PE</td>
+                        <td>édition 2026</td>
+                        <td>Licence Ouverte 2.0</td>
+                    </tr>
+                    <tr>
+                        <td>Population municipale</td>
+                        <td>INSEE, diffusée dans ADMIN EXPRESS</td>
+                        <td>population au 1er janvier 2022</td>
+                        <td>Licence Ouverte 2.0</td>
+                    </tr>
+                    <tr>
+                        <td>Surface des communes</td>
+                        <td>calculée sur IGN, ADMIN EXPRESS COG (tracé à pleine précision)</td>
+                        <td>édition 2026</td>
+                        <td>Licence Ouverte 2.0</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
     </main>
     <footer>
-        <p><a href="../index.html" target="_blank">Retour à l'accueil</a></p>
+        <p><a href="../index.html">Retour à l'accueil</a></p>
     </footer>
 </body>
 
